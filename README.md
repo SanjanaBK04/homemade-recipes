@@ -100,9 +100,9 @@ npm run dev --prefix client
 
 Add your own screenshots after running the project:
 
-- `docs/homepage.png`
-- `docs/menu-and-cart.png`
-- `docs/checkout.png`
+- `home.jpg`
+- `cart.jpg`
+- `checkout.jpg`
 
 Add a short screen recording or hosted demo URL here when available.
 
