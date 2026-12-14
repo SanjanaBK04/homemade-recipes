@@ -43,7 +43,6 @@ tm-recipes-mern/
 └── package.json
 ```
 
-The React client calls the Express API. The API reads products from MongoDB and saves customer orders in MongoDB. The first server start inserts the 40 starter menu items if the products collection is empty.
 
 ## Run locally
 
@@ -98,13 +97,10 @@ npm run dev --prefix client
 
 ## Screenshots / demo
 
-Add your own screenshots after running the project:
-
 - `home.jpg`
 - `cart.jpg`
 - `checkout.jpg`
 
-Add a short screen recording or hosted demo URL here when available.
 
 ## AI Development Experience – Code0
 
