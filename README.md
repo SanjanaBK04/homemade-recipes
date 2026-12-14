@@ -1,4 +1,4 @@
-# TM Recipes — Homemade Food Ordering App
+# Homemade Food Ordering App
 
 TM Recipes is a small MERN-stack food ordering application for a fictional homemade vegetarian cloud kitchen. Customers can browse four menu categories, search dishes, add items to a cart, and submit an order with delivery details.
 
